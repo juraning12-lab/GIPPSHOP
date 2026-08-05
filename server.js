@@ -21,7 +21,7 @@ const fs = require('fs');
 const mongoose = require('mongoose');
 
 const app = express();
-const PORT = 3000;
+
 const PROMPTPAY_NUMBER = "0812345678"; 
 
 // ==========================================

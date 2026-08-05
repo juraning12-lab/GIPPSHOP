@@ -595,7 +595,7 @@ app.get('/admin/delete-product/:id', async (req, res) => {
 // ==========================================
 // 6. สั่งรันเซิร์ฟเวอร์
 // ==========================================
- PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => {
-  console.log(`Server is running on port ${PORT}`);
+    console.log(`Server is running on port ${PORT}`);
 });
